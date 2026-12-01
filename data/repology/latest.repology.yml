@@ -1,23 +1,61 @@
-- repo: crates_io
+- repo: termux
   srcname: kibi
+  binname: kibi
   visiblename: kibi
   version: 0.3.3
   origversion: null
   status: newest
-  summary: A text editor in less than 1024 lines of code with syntax highlighting, search and more.
-- repo: alpine_3_17
-  subrepo: community
+  summary: A tiny terminal text editor, written in Rust
+  maintainers:
+    - termux@github
+- repo: void_x86_64
+  subrepo: x86_64
   srcname: kibi
   binname: kibi
   visiblename: kibi
-  version: 0.2.2
-  origversion: 0.2.2-r1
-  status: outdated
-  summary: A text editor in ≤1024 lines of code, written in Rust
+  version: 0.3.3
+  origversion: 0.3.3_1
+  status: newest
+  summary: Lightweight, configurable text editor
   maintainers:
-    - jakub@jirutka.cz
+    - orphan@voidlinux.org
   licenses:
-    - (Apache-2.0 OR MIT) AND BSD-2-Clause
+    - Apache-2.0
+    - MIT
+- repo: wikidata
+  srcname: Q104451372
+  visiblename: Kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: terminal text editor
+  licenses:
+    - Apache License 2.0
+    - MIT License
+- repo: pkgsrc_current
+  srcname: editors/kibi
+  binname: kibi
+  visiblename: editors/kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: Text editor in less than 1024 lines of code, written in Rust
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - editors
+- repo: pkgsrc_2026_3
+  srcname: editors/kibi
+  binname: kibi
+  visiblename: editors/kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: Text editor in less than 1024 lines of code, written in Rust
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - editors
 - repo: alpine_3_18
   subrepo: community
   srcname: kibi
@@ -158,6 +196,13 @@
     - ilai-deutel@github
   licenses:
     - MIT OR Apache-2.0
+- repo: crates_io
+  srcname: kibi
+  visiblename: kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: A text editor in less than 1024 lines of code with syntax highlighting, search and more.
 - repo: freebsd
   srcname: editors/kibi
   binname: kibi
@@ -283,61 +328,3 @@
     - pkgsrc-users@netbsd.org
   categories:
     - editors
-- repo: pkgsrc_2026_3
-  srcname: editors/kibi
-  binname: kibi
-  visiblename: editors/kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: Text editor in less than 1024 lines of code, written in Rust
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - editors
-- repo: pkgsrc_current
-  srcname: editors/kibi
-  binname: kibi
-  visiblename: editors/kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: Text editor in less than 1024 lines of code, written in Rust
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - editors
-- repo: termux
-  srcname: kibi
-  binname: kibi
-  visiblename: kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: A tiny terminal text editor, written in Rust
-  maintainers:
-    - termux@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: kibi
-  binname: kibi
-  visiblename: kibi
-  version: 0.3.3
-  origversion: 0.3.3_1
-  status: newest
-  summary: Lightweight, configurable text editor
-  maintainers:
-    - orphan@voidlinux.org
-  licenses:
-    - Apache-2.0
-    - MIT
-- repo: wikidata
-  srcname: Q104451372
-  visiblename: Kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: terminal text editor
-  licenses:
-    - Apache License 2.0
-    - MIT License
