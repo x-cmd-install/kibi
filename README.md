@@ -30,8 +30,8 @@ Overall score: **8.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 0 | 1 | 4 | 0 | 0 | 2 |
-| 90d | 2026-09-05 | 0 | 13 | 9 | 1 | 1 | 13 |
-| last180d | 2026-06-07 | 0 | 22 | 9 | 2 | 1 | 26 |
-| 360d | 2025-12-09 | 1 | 79 | 9 | 2 | 1 | 91 |
-| last720d | 2024-12-14 | 4 | 217 | 13 | 15 | 5 | 239 |
+| 30d | 2026-11-05 | 0 | 0 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 0 | 1 | 4 | 0 | 0 | 2 |
+| 90d | 2026-09-06 | 0 | 11 | 7 | 1 | 1 | 13 |
+| last180d | 2026-06-08 | 0 | 22 | 9 | 2 | 1 | 26 |
+| 360d | 2025-12-10 | 1 | 79 | 9 | 2 | 1 | 91 |
+| last720d | 2024-12-15 | 4 | 217 | 13 | 15 | 5 | 239 |
 
 ## Release assets
 
@@ -108,6 +108,17 @@ Lowest-scoring checks:
 | [kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.asc](https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.asc) | 228 B | `native/linux/x64/musl` |
 | [kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.intoto.jsonl](https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.intoto.jsonl) | 20.2 KiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/kibi). **16** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.3.3` | ✅ latest |
+| Nix unstable | `0.3.3` | ✅ latest |
+| Void | `0.3.3` | ✅ latest |
+| Alpine edge | `0.3.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kibi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +128,4 @@ Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T12:34:36Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T05:42:42Z._
