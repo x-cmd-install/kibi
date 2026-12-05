@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 246098,
       "digest": "sha256:5bbccef73b5a4939bc02c4576e97bb31a4e74ad7c1e9eb541f8b9caf04cd218d",
-      "download_count": 436,
+      "download_count": 439,
       "created_at": "2026-02-01T15:56:35Z",
       "updated_at": "2026-02-01T15:56:35Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:2efbaa7a6add728d03c645671dfc2031c5a1e7a2571933410067080f0fe7f0c4",
-      "download_count": 69,
+      "download_count": 70,
       "created_at": "2026-02-01T18:00:56Z",
       "updated_at": "2026-02-01T18:00:56Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-apple-darwin.tar.gz.asc"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:4f52f45d3d95887c9a16c1cd1bc3358c654799a8af0bcfb380134d90a185f03c",
-      "download_count": 66,
+      "download_count": 67,
       "created_at": "2026-02-01T18:00:56Z",
       "updated_at": "2026-02-01T18:00:56Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-linux-android.tar.gz.asc"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 206179,
       "digest": "sha256:6a7c58aaa6a2a16a3fcdd405f9b4cd36796c093d45b0f7ff98603bfa5156e8b2",
-      "download_count": 350,
+      "download_count": 353,
       "created_at": "2026-02-01T15:56:35Z",
       "updated_at": "2026-02-01T15:56:35Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-pc-windows-msvc.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:ae748df8be327ddcd669a766ba2580858c6833602de591b1a7e2b69790b40491",
-      "download_count": 69,
+      "download_count": 70,
       "created_at": "2026-02-01T18:00:55Z",
       "updated_at": "2026-02-01T18:00:56Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-pc-windows-msvc.zip.asc"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 20767,
       "digest": "sha256:354fc8aa31a45f325c13150f144c6c3883ef6abe1149a00b2b5b3f858244409f",
-      "download_count": 72,
+      "download_count": 73,
       "created_at": "2026-02-01T15:56:35Z",
       "updated_at": "2026-02-01T15:56:36Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-pc-windows-msvc.zip.intoto.jsonl"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 208846,
       "digest": "sha256:9d3786cf351feb8538b03a7de0e76da987d76d0608cb5c83f789c840a0290add",
-      "download_count": 327,
+      "download_count": 331,
       "created_at": "2026-02-01T15:56:35Z",
       "updated_at": "2026-02-01T15:56:36Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-unknown-linux-gnu.tar.gz"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:1ea27a30fdb9ac6bbd58d0e20030a6a4879ae7671341216dc3ecbc3dc0b0dc7e",
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2026-02-01T18:00:55Z",
       "updated_at": "2026-02-01T18:00:55Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-unknown-linux-gnu.tar.gz.asc"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 243525,
       "digest": "sha256:3a919c30cb13bd1d45886fcbb5aa99e26ab8c0d452081fe8deba0c3a158af96e",
-      "download_count": 337,
+      "download_count": 340,
       "created_at": "2026-02-01T15:56:35Z",
       "updated_at": "2026-02-01T15:56:36Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-unknown-linux-musl.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:14786c87780404cf36c17313b1b3136af6e512cf6cf88984dc9622f6ed37d701",
-      "download_count": 59,
+      "download_count": 60,
       "created_at": "2026-02-01T18:00:55Z",
       "updated_at": "2026-02-01T18:00:55Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-aarch64-unknown-linux-musl.tar.gz.asc"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:a99c0f58819cd827e587637eeb8fc9771e046af042df9e0d5049f86c62b7f368",
-      "download_count": 61,
+      "download_count": 62,
       "created_at": "2026-02-01T18:00:55Z",
       "updated_at": "2026-02-01T18:00:55Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-i686-pc-windows-msvc.zip.asc"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:781cb934d8fed5d03cdf77b052040f7f82e31e3a7cec1c2f0161901572fc83f3",
-      "download_count": 62,
+      "download_count": 64,
       "created_at": "2026-02-01T18:00:55Z",
       "updated_at": "2026-02-01T18:00:55Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-i686-unknown-linux-gnu.tar.gz.asc"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:ee7073761c80c6f00d8af26f0ceb1a496b92abbdc385f645f3479738bb141ea0",
-      "download_count": 56,
+      "download_count": 57,
       "created_at": "2026-02-01T18:00:54Z",
       "updated_at": "2026-02-01T18:00:55Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-wasm32-wasip1.tar.gz.asc"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 262516,
       "digest": "sha256:71f124685ec22826e9dd742a568580ba8d4a85386d3f7a11e1bf0faaab9dc24e",
-      "download_count": 336,
+      "download_count": 339,
       "created_at": "2026-02-01T15:56:36Z",
       "updated_at": "2026-02-01T15:56:36Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-apple-darwin.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:95ab8c205c99424ac297ec845960b44f0b5f16dcb782d9355f10091a3d6330b6",
-      "download_count": 54,
+      "download_count": 55,
       "created_at": "2026-02-01T18:00:54Z",
       "updated_at": "2026-02-01T18:00:54Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-apple-darwin.tar.gz.asc"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 238461,
       "digest": "sha256:38e8e31fbdf6026a30d04e0e3511c5594bf853f30f57312805cd49571294bdf8",
-      "download_count": 362,
+      "download_count": 365,
       "created_at": "2026-02-01T15:56:36Z",
       "updated_at": "2026-02-01T15:56:36Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-pc-windows-gnu.zip"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:da4acf00ebc611f62ed7198f815960ff99bd15eaf42134abe77d2c96b07f626a",
-      "download_count": 55,
+      "download_count": 56,
       "created_at": "2026-02-01T18:00:54Z",
       "updated_at": "2026-02-01T18:00:54Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-pc-windows-gnu.zip.asc"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:68f99ae8cf6f0d2c945f105296816ec1f7e27296123684ac4b2cb168e04b4648",
-      "download_count": 58,
+      "download_count": 59,
       "created_at": "2026-02-01T18:00:54Z",
       "updated_at": "2026-02-01T18:00:54Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-pc-windows-msvc.zip.asc"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 230992,
       "digest": "sha256:61acb4431411f3ecc438062b8ea296fbde15c3d1303ad54d9ae5deea12b7765c",
-      "download_count": 996,
+      "download_count": 1001,
       "created_at": "2026-02-01T15:56:37Z",
       "updated_at": "2026-02-01T15:56:37Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-gnu.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:7525243fbeba955513e27874213fb130d4ca379dd0c37a2f4710f444398dc9f4",
-      "download_count": 95,
+      "download_count": 96,
       "created_at": "2026-02-01T18:00:54Z",
       "updated_at": "2026-02-01T18:00:54Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-gnu.tar.gz.asc"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 265921,
       "digest": "sha256:04e8c9c1deb404316a311929e8a32d5a9a531800f3a95a8cc0bfeccf33946212",
-      "download_count": 522,
+      "download_count": 526,
       "created_at": "2026-02-01T15:56:37Z",
       "updated_at": "2026-02-01T15:56:37Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:c638522b39130282bc53bec3abc1ede0cc94604d8d5ad7992636032a71d87c93",
-      "download_count": 60,
+      "download_count": 61,
       "created_at": "2026-02-01T18:00:53Z",
       "updated_at": "2026-02-01T18:00:54Z",
       "browser_download_url": "https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.asc"

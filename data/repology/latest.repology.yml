@@ -1,61 +1,15 @@
-- repo: termux
-  srcname: kibi
-  binname: kibi
-  visiblename: kibi
+- repo: aur
+  srcname: kibi-bin
+  binname: kibi-bin
+  visiblename: kibi-bin
   version: 0.3.3
-  origversion: null
+  origversion: 0.3.3-1
   status: newest
-  summary: A tiny terminal text editor, written in Rust
+  summary: A tiny text editor, written in Rust
   maintainers:
-    - termux@github
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: kibi
-  binname: kibi
-  visiblename: kibi
-  version: 0.3.3
-  origversion: 0.3.3_1
-  status: newest
-  summary: Lightweight, configurable text editor
-  maintainers:
-    - orphan@voidlinux.org
+    - ilai-deutel@github
   licenses:
-    - Apache-2.0
-    - MIT
-- repo: wikidata
-  srcname: Q104451372
-  visiblename: Kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: terminal text editor
-  licenses:
-    - Apache License 2.0
-    - MIT License
-- repo: pkgsrc_current
-  srcname: editors/kibi
-  binname: kibi
-  visiblename: editors/kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: Text editor in less than 1024 lines of code, written in Rust
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - editors
-- repo: pkgsrc_2026_3
-  srcname: editors/kibi
-  binname: kibi
-  visiblename: editors/kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: Text editor in less than 1024 lines of code, written in Rust
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - editors
+    - MIT OR Apache-2.0
 - repo: alpine_3_18
   subrepo: community
   srcname: kibi
@@ -164,18 +118,6 @@
   srcname: kibi
   binname: kibi
   visiblename: kibi
-  version: 0.3.3
-  origversion: 0.3.3-1
-  status: newest
-  summary: A tiny text editor, written in Rust
-  maintainers:
-    - ilai-deutel@github
-  licenses:
-    - MIT OR Apache-2.0
-- repo: aur
-  srcname: kibi-bin
-  binname: kibi-bin
-  visiblename: kibi-bin
   version: 0.3.3
   origversion: 0.3.3-1
   status: newest
@@ -303,6 +245,19 @@
   licenses:
     - Apache-2.0
     - MIT
+- repo: nix_stable_26_11
+  srcname: kibi
+  visiblename: kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: Text editor in ≤1024 lines of code, written in Rust
+  maintainers:
+    - roberto.diremigio@gmail.com
+    - ilai-deutel@github
+  licenses:
+    - Apache-2.0
+    - MIT
 - repo: nix_unstable
   srcname: kibi
   visiblename: kibi
@@ -328,3 +283,61 @@
     - pkgsrc-users@netbsd.org
   categories:
     - editors
+- repo: pkgsrc_2026_3
+  srcname: editors/kibi
+  binname: kibi
+  visiblename: editors/kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: Text editor in less than 1024 lines of code, written in Rust
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - editors
+- repo: pkgsrc_current
+  srcname: editors/kibi
+  binname: kibi
+  visiblename: editors/kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: Text editor in less than 1024 lines of code, written in Rust
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - editors
+- repo: termux
+  srcname: kibi
+  binname: kibi
+  visiblename: kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: A tiny terminal text editor, written in Rust
+  maintainers:
+    - termux@github
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: kibi
+  binname: kibi
+  visiblename: kibi
+  version: 0.3.3
+  origversion: 0.3.3_1
+  status: newest
+  summary: Lightweight, configurable text editor
+  maintainers:
+    - orphan@voidlinux.org
+  licenses:
+    - Apache-2.0
+    - MIT
+- repo: wikidata
+  srcname: Q104451372
+  visiblename: Kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: terminal text editor
+  licenses:
+    - Apache License 2.0
+    - MIT License
