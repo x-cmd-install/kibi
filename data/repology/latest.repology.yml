@@ -1,15 +1,22 @@
 - repo: aur
-  srcname: kibi-bin
-  binname: kibi-bin
-  visiblename: kibi-bin
-  version: 0.3.3
-  origversion: 0.3.3-1
-  status: newest
+  srcname: kibi-git
+  binname: kibi-git
+  visiblename: kibi-git
+  version: 0.3.2.r0.g274b371
+  origversion: 0.3.2.r0.g274b371-1
+  status: rolling
   summary: A tiny text editor, written in Rust
   maintainers:
     - ilai-deutel@github
   licenses:
     - MIT OR Apache-2.0
+- repo: crates_io
+  srcname: kibi
+  visiblename: kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: A text editor in less than 1024 lines of code with syntax highlighting, search and more.
 - repo: alpine_3_18
   subrepo: community
   srcname: kibi
@@ -101,6 +108,19 @@
     - jakub@jirutka.cz
   licenses:
     - ( Apache-2.0 OR MIT ) AND BSD-2-Clause
+- repo: alpine_3_25
+  subrepo: community
+  srcname: kibi
+  binname: kibi
+  visiblename: kibi
+  version: 0.3.3
+  origversion: 0.3.3-r1
+  status: newest
+  summary: Text editor in ≤1024 lines of code, written in Rust
+  maintainers:
+    - jakub@jirutka.cz
+  licenses:
+    - ( Apache-2.0 OR MIT ) AND BSD-2-Clause
 - repo: alpine_edge
   subrepo: community
   srcname: kibi
@@ -127,24 +147,17 @@
   licenses:
     - MIT OR Apache-2.0
 - repo: aur
-  srcname: kibi-git
-  binname: kibi-git
-  visiblename: kibi-git
-  version: 0.3.2.r0.g274b371
-  origversion: 0.3.2.r0.g274b371-1
-  status: rolling
+  srcname: kibi-bin
+  binname: kibi-bin
+  visiblename: kibi-bin
+  version: 0.3.3
+  origversion: 0.3.3-1
+  status: newest
   summary: A tiny text editor, written in Rust
   maintainers:
     - ilai-deutel@github
   licenses:
     - MIT OR Apache-2.0
-- repo: crates_io
-  srcname: kibi
-  visiblename: kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: A text editor in less than 1024 lines of code with syntax highlighting, search and more.
 - repo: freebsd
   srcname: editors/kibi
   binname: kibi
