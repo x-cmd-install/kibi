@@ -1,22 +1,3 @@
-- repo: aur
-  srcname: kibi-git
-  binname: kibi-git
-  visiblename: kibi-git
-  version: 0.3.2.r0.g274b371
-  origversion: 0.3.2.r0.g274b371-1
-  status: rolling
-  summary: A tiny text editor, written in Rust
-  maintainers:
-    - ilai-deutel@github
-  licenses:
-    - MIT OR Apache-2.0
-- repo: crates_io
-  srcname: kibi
-  visiblename: kibi
-  version: 0.3.3
-  origversion: null
-  status: newest
-  summary: A text editor in less than 1024 lines of code with syntax highlighting, search and more.
 - repo: alpine_3_18
   subrepo: community
   srcname: kibi
@@ -158,6 +139,25 @@
     - ilai-deutel@github
   licenses:
     - MIT OR Apache-2.0
+- repo: aur
+  srcname: kibi-git
+  binname: kibi-git
+  visiblename: kibi-git
+  version: 0.3.2.r0.g274b371
+  origversion: 0.3.2.r0.g274b371-1
+  status: rolling
+  summary: A tiny text editor, written in Rust
+  maintainers:
+    - ilai-deutel@github
+  licenses:
+    - MIT OR Apache-2.0
+- repo: crates_io
+  srcname: kibi
+  visiblename: kibi
+  version: 0.3.3
+  origversion: null
+  status: newest
+  summary: A text editor in less than 1024 lines of code with syntax highlighting, search and more.
 - repo: freebsd
   srcname: editors/kibi
   binname: kibi
@@ -167,7 +167,7 @@
   status: outdated
   summary: Tiny text editor written in Rust
   maintainers:
-    - lcook@freebsd.org
+    - ports@freebsd.org
   categories:
     - editors
 - repo: gnuguix
