@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-10 | 0 | 1 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-10 | 0 | 11 | 7 | 1 | 2 | 13 |
-| last180d | 2026-06-12 | 0 | 22 | 9 | 2 | 2 | 26 |
-| 360d | 2025-12-14 | 1 | 79 | 9 | 2 | 2 | 86 |
-| last720d | 2024-12-19 | 4 | 217 | 13 | 15 | 6 | 239 |
+| 30d | 2026-11-10 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-11 | 0 | 1 | 4 | 0 | 1 | 2 |
+| 90d | 2026-09-11 | 0 | 11 | 7 | 1 | 2 | 13 |
+| last180d | 2026-06-13 | 0 | 22 | 9 | 2 | 2 | 26 |
+| 360d | 2025-12-15 | 1 | 74 | 9 | 2 | 2 | 86 |
+| last720d | 2024-12-20 | 4 | 217 | 13 | 15 | 6 | 239 |
 
 ## Release assets
 
@@ -108,6 +108,17 @@ Lowest-scoring checks:
 | [kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.asc](https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.asc) | 228 B | `native/linux/x64/musl` |
 | [kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.intoto.jsonl](https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.intoto.jsonl) | 20.2 KiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/kibi). **17** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.3.3` | ✅ latest |
+| Nix unstable | `0.3.3` | ✅ latest |
+| Void | `0.3.3` | ✅ latest |
+| Alpine edge | `0.3.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kibi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +128,4 @@ Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T09:09:23Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T12:36:54Z._
