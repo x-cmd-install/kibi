@@ -26,13 +26,13 @@ x install kibi
 
 ## OpenSSF Scorecard 评分
 
-总评分: **8.3 / 10**
+总评分: **8.1 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Vulnerabilities** (3/10) — 7 existing vulnerabilities detected
 
 ## 源代码
 
@@ -47,7 +47,7 @@ x install kibi
 
 ## 流行度
 
-- **Star**: 1,968 · **Fork**: 121 · **开放 issue**: 58 · **贡献者**: 29
+- **Star**: 1,969 · **Fork**: 121 · **开放 issue**: 58 · **贡献者**: 29
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install kibi
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 0 | 1 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-12 | 0 | 11 | 7 | 1 | 2 | 13 |
-| last180d | 2026-06-14 | 0 | 22 | 9 | 2 | 2 | 26 |
-| 360d | 2025-12-16 | 1 | 74 | 9 | 2 | 2 | 86 |
-| last720d | 2024-12-21 | 4 | 217 | 13 | 15 | 6 | 239 |
+| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-13 | 0 | 1 | 4 | 0 | 1 | 2 |
+| 90d | 2026-09-13 | 0 | 10 | 7 | 1 | 2 | 13 |
+| last180d | 2026-06-15 | 0 | 22 | 9 | 2 | 2 | 26 |
+| 360d | 2025-12-17 | 1 | 74 | 9 | 2 | 2 | 86 |
+| last720d | 2024-12-22 | 4 | 217 | 13 | 15 | 6 | 239 |
 
 ## Release 资产
 
@@ -117,4 +117,4 @@ kibi 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T13:17:48Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T13:23:49Z._

@@ -26,13 +26,13 @@ Total: **14,584** lines of code across **91** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.3 / 10**
+Overall score: **8.1 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (1/10) — Found 1/10 approved changesets -- score normalized to 1
-- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Vulnerabilities** (3/10) — 7 existing vulnerabilities detected
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,968 · **Forks**: 121 · **Open issues**: 58 · **Contributors**: 29
+- **Stars**: 1,969 · **Forks**: 121 · **Open issues**: 58 · **Contributors**: 29
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 0 | 1 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-12 | 0 | 11 | 7 | 1 | 2 | 13 |
-| last180d | 2026-06-14 | 0 | 22 | 9 | 2 | 2 | 26 |
-| 360d | 2025-12-16 | 1 | 74 | 9 | 2 | 2 | 86 |
-| last720d | 2024-12-21 | 4 | 217 | 13 | 15 | 6 | 239 |
+| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-13 | 0 | 1 | 4 | 0 | 1 | 2 |
+| 90d | 2026-09-13 | 0 | 10 | 7 | 1 | 2 | 13 |
+| last180d | 2026-06-15 | 0 | 22 | 9 | 2 | 2 | 26 |
+| 360d | 2025-12-17 | 1 | 74 | 9 | 2 | 2 | 86 |
+| last720d | 2024-12-22 | 4 | 217 | 13 | 15 | 6 | 239 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:17:47Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:23:47Z._
