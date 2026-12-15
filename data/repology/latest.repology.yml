@@ -163,7 +163,7 @@
   binname: kibi
   visiblename: editors/kibi
   version: 0.3.1
-  origversion: 0.3.1_9
+  origversion: 0.3.1_10
   status: outdated
   summary: Tiny text editor written in Rust
   maintainers:
