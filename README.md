@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,968 · **Forks**: 121 · **Open issues**: 58 · **Contributors**: 29
+- **Stars**: 1,969 · **Forks**: 121 · **Open issues**: 58 · **Contributors**: 29
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-15 | 0 | 1 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-15 | 0 | 10 | 7 | 1 | 2 | 13 |
-| last180d | 2026-06-17 | 0 | 22 | 9 | 2 | 2 | 26 |
-| 360d | 2025-12-19 | 1 | 74 | 9 | 2 | 2 | 86 |
-| last720d | 2024-12-24 | 4 | 216 | 13 | 15 | 6 | 239 |
+| 30d | 2026-11-15 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-16 | 0 | 1 | 4 | 0 | 1 | 2 |
+| 90d | 2026-09-16 | 0 | 10 | 7 | 1 | 2 | 13 |
+| last180d | 2026-06-18 | 0 | 22 | 9 | 2 | 2 | 26 |
+| 360d | 2025-12-20 | 1 | 74 | 9 | 2 | 2 | 86 |
+| last720d | 2024-12-25 | 4 | 216 | 13 | 15 | 6 | 239 |
 
 ## Release assets
 
@@ -108,6 +108,17 @@ Lowest-scoring checks:
 | [kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.asc](https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.asc) | 228 B | `native/linux/x64/musl` |
 | [kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.intoto.jsonl](https://github.com/ilai-deutel/kibi/releases/download/v0.3.3/kibi-v0.3.3-x86_64-unknown-linux-musl.tar.gz.intoto.jsonl) | 20.2 KiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **30** distros on [repology.org](https://repology.org/project/kibi). **17** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.3.3` | ✅ latest |
+| Nix unstable | `0.3.3` | ✅ latest |
+| Void | `0.3.3` | ✅ latest |
+| Alpine edge | `0.3.3` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kibi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -117,4 +128,4 @@ Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T12:01:25Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T18:02:46Z._
