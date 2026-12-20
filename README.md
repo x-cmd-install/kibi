@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-20 | 0 | 1 | 4 | 0 | 1 | 2 |
-| 90d | 2026-09-20 | 0 | 10 | 7 | 1 | 1 | 13 |
-| last180d | 2026-06-22 | 0 | 22 | 9 | 2 | 2 | 26 |
-| 360d | 2025-12-24 | 1 | 74 | 9 | 2 | 2 | 86 |
-| last720d | 2024-12-29 | 4 | 216 | 13 | 15 | 6 | 239 |
+| 30d | 2026-11-20 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-21 | 0 | 1 | 4 | 0 | 1 | 1 |
+| 90d | 2026-09-21 | 0 | 10 | 7 | 1 | 1 | 7 |
+| last180d | 2026-06-23 | 0 | 22 | 9 | 2 | 2 | 26 |
+| 360d | 2025-12-25 | 1 | 74 | 9 | 2 | 2 | 81 |
+| last720d | 2024-12-30 | 4 | 215 | 13 | 15 | 6 | 239 |
 
 ## Release assets
 
@@ -117,4 +117,4 @@ Install metadata for kibi lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:36:25Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:18:28Z._
